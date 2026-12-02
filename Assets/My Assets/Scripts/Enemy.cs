@@ -15,13 +15,11 @@ public class Enemy : MonoBehaviour
 
     float despawnTime = 3f;
 
-    Transform target;
+    public Transform target;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        target = player.transform;
-
         collider = GetComponent<CapsuleCollider>();
 
         animator.SetFloat("moveSpeed", moveSpeed * 0.25f);
@@ -32,6 +30,7 @@ public class Enemy : MonoBehaviour
     {
         if (alive)
         {
+            transform.LookAt(target.position);
             transform.position = Vector3.MoveTowards(transform.position, target.position, Time.deltaTime * moveSpeed);
         }
     }
@@ -55,6 +54,8 @@ public class Enemy : MonoBehaviour
     private IEnumerator Despawn()
     {
         yield return new WaitForSeconds(despawnTime);
+
+        FindAnyObjectByType<EnemySpawner>().enemyDie?.Invoke();
 
         Destroy(gameObject);
     }

@@ -1,0 +1,64 @@
+using UnityEngine;
+using UnityEngine.Events;
+
+public class EnemySpawner : MonoBehaviour
+{
+    [SerializeField] GameObject enemyPrefab;
+
+    [SerializeField] Transform[] spawnPoints;
+
+    [SerializeField] int maxEnemies = 3;
+
+    [SerializeField] float spawnWait = 3f;
+
+    [SerializeField] GameObject player;
+
+    int currentEnemyCount = 0;
+
+    float ticker = 0;
+
+    public UnityEvent enemyDie;
+
+    private void OnEnable()
+    {
+        enemyDie.AddListener(HandleEnemyDie);
+    }
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    private void FixedUpdate()
+    {
+        ticker += Time.deltaTime;
+
+        if (ticker >= spawnWait)
+        {
+            if (currentEnemyCount < maxEnemies)
+            {
+                SpawnEnemy();
+            }
+
+            ticker = 0;
+        }
+       
+    }
+
+    private void SpawnEnemy()
+    {
+        Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)];
+
+        Enemy enemy = Instantiate(enemyPrefab, spawnPoint).GetComponent<Enemy>();
+
+        enemy.target = player.transform;
+
+        currentEnemyCount++;
+    }
+
+    private void HandleEnemyDie()
+    {
+        currentEnemyCount--;
+    }
+}

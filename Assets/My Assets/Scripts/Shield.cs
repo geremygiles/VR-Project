@@ -6,11 +6,17 @@ public class Shield : MonoBehaviour
 {
     [SerializeField] Transform spawnPoint;
 
+    [SerializeField] GameObject player;
+
+    [SerializeField] float magToPlayer = 50f;
+
     Rigidbody rb;
 
     float respawnTime = 5f;
 
-    //bool thrown = false;
+    bool thrown = false;
+
+    bool hitEnemy = false;
 
     private void Start()
     {
@@ -18,22 +24,41 @@ public class Shield : MonoBehaviour
         gameObject.tag = "Inactive";
     }
 
-    // Update is called once per frame
-    void Update()
+    private void FixedUpdate()
     {
-        
+        if (rb != null)
+        {
+            if (thrown && hitEnemy)
+            {
+                Debug.Log("trying to return");
+                Vector3 towardsPlayer = (player.transform.position - rb.position).normalized;
+                float currentSpeed = rb.linearVelocity.magnitude;
+
+                Vector3 newDir = towardsPlayer * currentSpeed;
+
+                rb.linearVelocity = Vector3.MoveTowards(rb.linearVelocity, towardsPlayer, magToPlayer * Time.fixedDeltaTime);
+
+                rb.AddForce(Vector3.up * 2f, ForceMode.Acceleration);
+            }
+        }
     }
 
     public void HandleGrab()
     {
         //StartCoroutine(Respawn());
+        StopAllCoroutines();
 
         gameObject.tag = "Shield";
+
+        hitEnemy = false;
+        thrown = false;
     }
 
     public void HandleThrow()
     {
         StartCoroutine(Respawn());
+        hitEnemy = false;
+        thrown = true;
     }
 
     
@@ -49,5 +74,14 @@ public class Shield : MonoBehaviour
         transform.rotation = spawnPoint.rotation;
 
         gameObject.tag = "Inactive";
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            hitEnemy = true;
+        }
+            
     }
 }

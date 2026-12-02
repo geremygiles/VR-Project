@@ -30,7 +30,9 @@ public class Enemy : MonoBehaviour
         if (alive)
         {
             transform.LookAt(target.position);
+            transform.rotation =  Quaternion.Euler(0, transform.rotation.eulerAngles.y, 0);
             transform.position = Vector3.MoveTowards(transform.position, target.position, Time.deltaTime * moveSpeed);
+            transform.position = new Vector3(transform.position.x, 0, transform.position.z);
         }
     }
 
@@ -38,7 +40,7 @@ public class Enemy : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Shield") || collision.gameObject.CompareTag("Hammer"))
         {
-            Die();
+            if (collision.rigidbody.linearVelocity.magnitude > 2f) Die();
         }
     }
 

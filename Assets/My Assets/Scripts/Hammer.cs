@@ -61,13 +61,15 @@ public class Hammer : MonoBehaviour
         {
             recallTicker += Time.deltaTime;
             Vector3 newPos = Vector3.Lerp(startPos, recallHand.transform.position, recallTicker / recallTime);
-            rb.MovePosition(newPos);
+            rb.linearVelocity = (newPos - rb.position) / Time.fixedDeltaTime;
 
             Vector3 awayFromPlayer = transform.position - recallHand.transform.position;
 
             Quaternion targetRot = Quaternion.LookRotation(awayFromPlayer);
 
             transform.rotation = Quaternion.Slerp(startRot, targetRot, recallTicker / rotateTime);
+
+            transform.Rotate(0f, 0f, 90f);
 
             //transform.LookAt(newPos);
             //transform.Rotate(0f, 180f, 0f);
@@ -76,7 +78,11 @@ public class Hammer : MonoBehaviour
             {
                 ResetHammer();
             }
-        }    
+        }  
+        //else if (!canRecall)
+        //{
+
+        //}
     }
 
     private void ResetHammer()
@@ -103,16 +109,20 @@ public class Hammer : MonoBehaviour
 
     private void HandleLeftTriggerPressed(InputAction.CallbackContext _)
     {
+        if (rb.linearVelocity.magnitude < 0.1f) canRecall = true;
         Recall(playerLeftHand);
     }
 
     private void HandleRightTriggerPressed(InputAction.CallbackContext _)
     {
+        if (rb.linearVelocity.magnitude < 0.1f) canRecall = true;
         Recall(playerRightHand);
     }
 
     public void Recall(GameObject hand)
     {
+        if (!canRecall) return;
+
         recallHand = hand;
 
         //recallTime = recallBaseTime * Vector3.Distance(recallHand.transform.position, transform.position);

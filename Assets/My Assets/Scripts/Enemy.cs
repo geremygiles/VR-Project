@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-    [SerializeField] GameObject player;
 
     [SerializeField] Animator animator;
 
@@ -37,7 +36,7 @@ public class Enemy : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.CompareTag("Shield"))
+        if (collision.gameObject.CompareTag("Shield") || collision.gameObject.CompareTag("Hammer"))
         {
             Die();
         }

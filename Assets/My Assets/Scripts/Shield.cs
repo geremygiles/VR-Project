@@ -10,11 +10,12 @@ public class Shield : MonoBehaviour
 
     float respawnTime = 5f;
 
-    bool thrown = false;
+    //bool thrown = false;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody>();
+        gameObject.tag = "Inactive";
     }
 
     // Update is called once per frame
@@ -26,6 +27,8 @@ public class Shield : MonoBehaviour
     public void HandleGrab()
     {
         //StartCoroutine(Respawn());
+
+        gameObject.tag = "Shield";
     }
 
     public void HandleThrow()
@@ -44,5 +47,7 @@ public class Shield : MonoBehaviour
         rb.linearVelocity = Vector3.zero;
 
         transform.rotation = spawnPoint.rotation;
+
+        gameObject.tag = "Inactive";
     }
 }

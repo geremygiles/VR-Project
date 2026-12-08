@@ -71,18 +71,11 @@ public class Hammer : MonoBehaviour
 
             transform.Rotate(0f, 0f, 90f);
 
-            //transform.LookAt(newPos);
-            //transform.Rotate(0f, 180f, 0f);
-
             if (recallTicker >= recallTime)
             {
                 ResetHammer();
             }
         }  
-        //else if (!canRecall)
-        //{
-
-        //}
     }
 
     private void ResetHammer()

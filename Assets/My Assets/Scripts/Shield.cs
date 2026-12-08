@@ -15,7 +15,7 @@ public class Shield : MonoBehaviour
     float respawnTime = 5f;
 
     bool thrown = false;
-
+    bool grabbed = false;
     bool hitEnemy = false;
 
     private void Start()
@@ -45,18 +45,20 @@ public class Shield : MonoBehaviour
 
     public void HandleGrab()
     {
-        //StartCoroutine(Respawn());
         StopAllCoroutines();
 
         gameObject.tag = "Shield";
 
         hitEnemy = false;
         thrown = false;
+        grabbed = true;
     }
 
     public void HandleThrow()
     {
         StartCoroutine(Respawn());
+
+        grabbed = false;
         hitEnemy = false;
         thrown = true;
     }
@@ -67,13 +69,18 @@ public class Shield : MonoBehaviour
     {
         yield return new WaitForSeconds(respawnTime);
 
-        transform.position = spawnPoint.position;
-        rb.angularVelocity = Vector3.zero;
-        rb.linearVelocity = Vector3.zero;
+        if (!grabbed)
+        {
+            transform.position = spawnPoint.position;
+            rb.angularVelocity = Vector3.zero;
+            rb.linearVelocity = Vector3.zero;
 
-        transform.rotation = spawnPoint.rotation;
+            transform.rotation = spawnPoint.rotation;
 
-        gameObject.tag = "Inactive";
+            gameObject.tag = "Inactive";
+
+            StartCoroutine(Respawn()); // Loops to ensure the shield never falls out of player's reach infinitely
+        }
     }
 
     private void OnCollisionEnter(Collision collision)

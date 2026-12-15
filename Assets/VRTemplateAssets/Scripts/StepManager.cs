@@ -41,6 +41,7 @@ namespace Unity.VRTemplate
             m_CurrentStepIndex = m_CurrentStepIndex + 1;
             if (m_CurrentStepIndex >= m_StepList.Count)
             {
+                FindAnyObjectByType<GameManager>().EnablePause();
                 pauseManager.TogglePause(true);
                 Destroy(gameObject.transform.parent.gameObject);
                 return;

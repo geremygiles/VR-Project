@@ -39,7 +39,7 @@ public class Enemy : MonoBehaviour
             transform.position = new Vector3(transform.position.x, 0, transform.position.z);
         }
 
-        if (Vector3.Distance(transform.position, target.position) < 1f)
+        if (Vector3.Distance(transform.position, target.position) < 2f)
         {
             StartCoroutine(DamagePlayer());
         }
@@ -52,7 +52,7 @@ public class Enemy : MonoBehaviour
         animator.SetTrigger("Attack");
         moveSpeed = 0;
 
-        yield return new WaitForSeconds(3f);
+        yield return new WaitForSeconds(2f);
 
         gameManager.DecrementHealth();
 

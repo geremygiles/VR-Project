@@ -11,11 +11,14 @@ public class EnemySpawner : MonoBehaviour
 
     [SerializeField] float spawnWait = 3f;
 
+    [SerializeField] float increaseDiff = 10f;
+
     [SerializeField] GameObject player;
 
     int currentEnemyCount = 0;
 
     float ticker = 0;
+    float diffTicker = 0;
 
     private PauseManager pauseManager;
 
@@ -47,7 +50,17 @@ public class EnemySpawner : MonoBehaviour
 
             ticker = 0;
         }
-       
+
+        diffTicker += Time.deltaTime;
+
+        if (diffTicker >= increaseDiff)
+        {
+            maxEnemies++;
+
+            diffTicker = 0;
+        }
+
+
     }
 
     private void SpawnEnemy()

@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 3921697}
   - component: {fileID: 3921699}
   - component: {fileID: 3921698}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -356,7 +356,7 @@ GameObject:
   - component: {fileID: 21574075}
   - component: {fileID: 21574077}
   - component: {fileID: 21574076}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -585,7 +585,7 @@ GameObject:
   - component: {fileID: 26014310}
   - component: {fileID: 26014312}
   - component: {fileID: 26014311}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -661,7 +661,7 @@ GameObject:
   - component: {fileID: 26254349}
   - component: {fileID: 26254351}
   - component: {fileID: 26254350}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -734,7 +734,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 34584741}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -774,7 +774,7 @@ GameObject:
   - component: {fileID: 46218703}
   - component: {fileID: 46218705}
   - component: {fileID: 46218704}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -850,7 +850,7 @@ GameObject:
   - component: {fileID: 54446923}
   - component: {fileID: 54446925}
   - component: {fileID: 54446924}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1043,7 +1043,7 @@ GameObject:
   - component: {fileID: 68001308}
   - component: {fileID: 68001310}
   - component: {fileID: 68001309}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: MaskFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1421,7 +1421,7 @@ GameObject:
   - component: {fileID: 75740757}
   - component: {fileID: 75740756}
   - component: {fileID: 75740755}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1572,7 +1572,7 @@ GameObject:
   - component: {fileID: 82055629}
   - component: {fileID: 82055631}
   - component: {fileID: 82055630}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1648,7 +1648,7 @@ GameObject:
   - component: {fileID: 83881484}
   - component: {fileID: 83881483}
   - component: {fileID: 83881482}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1800,7 +1800,7 @@ GameObject:
   - component: {fileID: 88266697}
   - component: {fileID: 88266699}
   - component: {fileID: 88266698}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2004,7 +2004,7 @@ GameObject:
   - component: {fileID: 94382697}
   - component: {fileID: 94382696}
   - component: {fileID: 94382695}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: PanelOutline
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2099,7 +2099,7 @@ GameObject:
   - component: {fileID: 101812313}
   - component: {fileID: 101812315}
   - component: {fileID: 101812314}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2174,7 +2174,7 @@ GameObject:
   - component: {fileID: 102513398}
   - component: {fileID: 102513400}
   - component: {fileID: 102513399}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2334,7 +2334,7 @@ GameObject:
   - component: {fileID: 125774855}
   - component: {fileID: 125774857}
   - component: {fileID: 125774856}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2410,7 +2410,7 @@ GameObject:
   - component: {fileID: 131420703}
   - component: {fileID: 131420705}
   - component: {fileID: 131420704}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2487,7 +2487,7 @@ GameObject:
   - component: {fileID: 154118230}
   - component: {fileID: 154118229}
   - component: {fileID: 154118228}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2638,7 +2638,7 @@ GameObject:
   - component: {fileID: 154219457}
   - component: {fileID: 154219459}
   - component: {fileID: 154219458}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2717,7 +2717,7 @@ GameObject:
   - component: {fileID: 158163412}
   - component: {fileID: 158163411}
   - component: {fileID: 158163410}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Resume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3015,7 +3015,7 @@ GameObject:
   - component: {fileID: 158586502}
   - component: {fileID: 158586504}
   - component: {fileID: 158586503}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3088,7 +3088,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 163133265}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Hammer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3459,7 +3459,7 @@ GameObject:
   - component: {fileID: 173077376}
   - component: {fileID: 173077375}
   - component: {fileID: 173077374}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3610,7 +3610,7 @@ GameObject:
   - component: {fileID: 173199420}
   - component: {fileID: 173199422}
   - component: {fileID: 173199421}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3918,7 +3918,7 @@ GameObject:
   - component: {fileID: 187995366}
   - component: {fileID: 187995368}
   - component: {fileID: 187995367}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4068,7 +4068,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 192707568}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Hammer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4335,7 +4335,7 @@ GameObject:
   - component: {fileID: 224937248}
   - component: {fileID: 224937250}
   - component: {fileID: 224937249}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4517,7 +4517,7 @@ GameObject:
   - component: {fileID: 238794518}
   - component: {fileID: 238794520}
   - component: {fileID: 238794519}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4593,7 +4593,7 @@ GameObject:
   - component: {fileID: 248110042}
   - component: {fileID: 248110044}
   - component: {fileID: 248110043}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4676,7 +4676,7 @@ GameObject:
   m_Component:
   - component: {fileID: 262463166}
   - component: {fileID: 262463167}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Interaction Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4762,7 +4762,7 @@ GameObject:
   - component: {fileID: 262889857}
   - component: {fileID: 262889859}
   - component: {fileID: 262889858}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4958,7 +4958,7 @@ GameObject:
   - component: {fileID: 277987088}
   - component: {fileID: 277987090}
   - component: {fileID: 277987089}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5034,7 +5034,7 @@ GameObject:
   - component: {fileID: 278323994}
   - component: {fileID: 278323996}
   - component: {fileID: 278323995}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5109,7 +5109,7 @@ GameObject:
   m_Component:
   - component: {fileID: 278761389}
   - component: {fileID: 278761390}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Outline  Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5214,7 +5214,7 @@ GameObject:
   - component: {fileID: 286511847}
   - component: {fileID: 286511849}
   - component: {fileID: 286511848}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5805,7 +5805,7 @@ GameObject:
   - component: {fileID: 326361397}
   - component: {fileID: 326361396}
   - component: {fileID: 326361395}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5961,7 +5961,7 @@ GameObject:
   - component: {fileID: 327790018}
   - component: {fileID: 327790020}
   - component: {fileID: 327790019}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6036,7 +6036,7 @@ GameObject:
   - component: {fileID: 328747254}
   - component: {fileID: 328747256}
   - component: {fileID: 328747255}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6111,7 +6111,7 @@ GameObject:
   - component: {fileID: 330916097}
   - component: {fileID: 330916099}
   - component: {fileID: 330916098}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6272,7 +6272,7 @@ GameObject:
   - component: {fileID: 334093590}
   - component: {fileID: 334093589}
   - component: {fileID: 334093588}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6381,7 +6381,7 @@ GameObject:
   - component: {fileID: 341427794}
   - component: {fileID: 341427796}
   - component: {fileID: 341427795}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6624,7 +6624,7 @@ GameObject:
   - component: {fileID: 349704803}
   - component: {fileID: 349704805}
   - component: {fileID: 349704804}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6698,7 +6698,7 @@ GameObject:
   m_Component:
   - component: {fileID: 369226455}
   - component: {fileID: 369226456}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6745,7 +6745,7 @@ GameObject:
   - component: {fileID: 371681119}
   - component: {fileID: 371681121}
   - component: {fileID: 371681120}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6821,7 +6821,7 @@ GameObject:
   - component: {fileID: 372152061}
   - component: {fileID: 372152063}
   - component: {fileID: 372152062}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6971,7 +6971,7 @@ GameObject:
   - component: {fileID: 383220160}
   - component: {fileID: 383220162}
   - component: {fileID: 383220161}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7050,7 +7050,7 @@ GameObject:
   - component: {fileID: 402700650}
   - component: {fileID: 402700649}
   - component: {fileID: 402700648}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Restart
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7348,7 +7348,7 @@ GameObject:
   - component: {fileID: 411923287}
   - component: {fileID: 411923289}
   - component: {fileID: 411923288}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: MaskFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7498,7 +7498,7 @@ GameObject:
   - component: {fileID: 417838531}
   - component: {fileID: 417838533}
   - component: {fileID: 417838532}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7574,7 +7574,7 @@ GameObject:
   - component: {fileID: 420184830}
   - component: {fileID: 420184832}
   - component: {fileID: 420184831}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7650,7 +7650,7 @@ GameObject:
   - component: {fileID: 427516779}
   - component: {fileID: 427516781}
   - component: {fileID: 427516780}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7727,7 +7727,7 @@ GameObject:
   - component: {fileID: 431365570}
   - component: {fileID: 431365569}
   - component: {fileID: 431365568}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7838,7 +7838,7 @@ GameObject:
   - component: {fileID: 439514977}
   - component: {fileID: 439514979}
   - component: {fileID: 439514978}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7926,6 +7926,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: 0.329
       objectReference: {fileID: 0}
+    - target: {fileID: 1767192433, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1767192439, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_ClearFlags
       value: 2
@@ -8010,11 +8014,19 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2626757739553014894, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2633365042866799530, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2766569358201078490, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3904471525139099824, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -8088,7 +8100,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1670256625, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 752290290}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1767192433, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 581523535}
   m_SourcePrefab: {fileID: 100100000, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
 --- !u!1 &445351544 stripped
 GameObject:
@@ -8106,7 +8121,7 @@ GameObject:
   - component: {fileID: 447775324}
   - component: {fileID: 447775326}
   - component: {fileID: 447775325}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8181,7 +8196,7 @@ GameObject:
   - component: {fileID: 452290041}
   - component: {fileID: 452290043}
   - component: {fileID: 452290042}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Card
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8256,7 +8271,7 @@ GameObject:
   - component: {fileID: 473652984}
   - component: {fileID: 473652986}
   - component: {fileID: 473652985}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: MaskFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8331,7 +8346,7 @@ GameObject:
   - component: {fileID: 475489689}
   - component: {fileID: 475489691}
   - component: {fileID: 475489690}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8407,7 +8422,7 @@ GameObject:
   - component: {fileID: 476115918}
   - component: {fileID: 476115920}
   - component: {fileID: 476115919}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8482,7 +8497,7 @@ GameObject:
   - component: {fileID: 476198055}
   - component: {fileID: 476198057}
   - component: {fileID: 476198056}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8557,7 +8572,7 @@ GameObject:
   - component: {fileID: 485671146}
   - component: {fileID: 485671148}
   - component: {fileID: 485671147}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Card
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8708,7 +8723,7 @@ GameObject:
   - component: {fileID: 492716571}
   - component: {fileID: 492716570}
   - component: {fileID: 492716569}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8934,7 +8949,7 @@ GameObject:
   - component: {fileID: 501732721}
   - component: {fileID: 501732723}
   - component: {fileID: 501732722}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9009,7 +9024,7 @@ GameObject:
   - component: {fileID: 501756933}
   - component: {fileID: 501756935}
   - component: {fileID: 501756934}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9084,7 +9099,7 @@ GameObject:
   - component: {fileID: 508071654}
   - component: {fileID: 508071656}
   - component: {fileID: 508071655}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9162,7 +9177,7 @@ GameObject:
   - component: {fileID: 508847447}
   - component: {fileID: 508847446}
   - component: {fileID: 508847445}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9508,7 +9523,7 @@ GameObject:
   - component: {fileID: 520155578}
   - component: {fileID: 520155580}
   - component: {fileID: 520155579}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Card
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9583,7 +9598,7 @@ GameObject:
   - component: {fileID: 523613351}
   - component: {fileID: 523613353}
   - component: {fileID: 523613352}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Front
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9809,7 +9824,7 @@ GameObject:
   - component: {fileID: 549187876}
   - component: {fileID: 549187878}
   - component: {fileID: 549187877}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9889,7 +9904,7 @@ GameObject:
   - component: {fileID: 551497088}
   - component: {fileID: 551497087}
   - component: {fileID: 551497086}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Quit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10191,7 +10206,7 @@ GameObject:
   - component: {fileID: 557516410}
   - component: {fileID: 557516409}
   - component: {fileID: 557516408}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Quit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10489,7 +10504,7 @@ GameObject:
   - component: {fileID: 562168206}
   - component: {fileID: 562168208}
   - component: {fileID: 562168207}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10639,6 +10654,27 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1767192434, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
   m_PrefabInstance: {fileID: 441087506}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &581523535
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 581523529}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &587962721
 GameObject:
   m_ObjectHideFlags: 0
@@ -10650,7 +10686,7 @@ GameObject:
   - component: {fileID: 587962722}
   - component: {fileID: 587962724}
   - component: {fileID: 587962723}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10923,7 +10959,7 @@ GameObject:
   - component: {fileID: 612809839}
   - component: {fileID: 612809841}
   - component: {fileID: 612809840}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11109,7 +11145,7 @@ GameObject:
   m_Component:
   - component: {fileID: 649387661}
   - component: {fileID: 649387662}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11154,7 +11190,7 @@ GameObject:
   m_Component:
   - component: {fileID: 657413171}
   - component: {fileID: 657413172}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11428,7 +11464,7 @@ GameObject:
   - component: {fileID: 669435379}
   - component: {fileID: 669435381}
   - component: {fileID: 669435380}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11503,7 +11539,7 @@ GameObject:
   - component: {fileID: 689711383}
   - component: {fileID: 689711385}
   - component: {fileID: 689711384}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11579,7 +11615,7 @@ GameObject:
   - component: {fileID: 699985402}
   - component: {fileID: 699985404}
   - component: {fileID: 699985403}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11739,7 +11775,7 @@ GameObject:
   - component: {fileID: 712739465}
   - component: {fileID: 712739467}
   - component: {fileID: 712739466}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11812,7 +11848,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 713973331}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: End Tutorial
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12145,7 +12181,7 @@ GameObject:
   - component: {fileID: 759454290}
   - component: {fileID: 759454292}
   - component: {fileID: 759454291}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12218,7 +12254,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 762596050}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Shield
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12296,7 +12332,7 @@ GameObject:
   - component: {fileID: 781427790}
   - component: {fileID: 781427792}
   - component: {fileID: 781427791}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12372,7 +12408,7 @@ GameObject:
   - component: {fileID: 787707726}
   - component: {fileID: 787707725}
   - component: {fileID: 787707724}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12524,7 +12560,7 @@ GameObject:
   - component: {fileID: 800465198}
   - component: {fileID: 800465197}
   - component: {fileID: 800465196}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: PanelOutline
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12619,7 +12655,7 @@ GameObject:
   - component: {fileID: 830461461}
   - component: {fileID: 830461463}
   - component: {fileID: 830461462}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Front
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12696,7 +12732,7 @@ GameObject:
   - component: {fileID: 838121347}
   - component: {fileID: 838121349}
   - component: {fileID: 838121348}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12771,7 +12807,7 @@ GameObject:
   - component: {fileID: 853531771}
   - component: {fileID: 853531773}
   - component: {fileID: 853531772}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12846,7 +12882,7 @@ GameObject:
   - component: {fileID: 857949929}
   - component: {fileID: 857949931}
   - component: {fileID: 857949930}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12921,7 +12957,7 @@ GameObject:
   - component: {fileID: 859634180}
   - component: {fileID: 859634182}
   - component: {fileID: 859634181}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12998,7 +13034,7 @@ GameObject:
   - component: {fileID: 866536631}
   - component: {fileID: 866536630}
   - component: {fileID: 866536629}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13255,7 +13291,7 @@ GameObject:
   - component: {fileID: 880881123}
   - component: {fileID: 880881125}
   - component: {fileID: 880881124}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13331,7 +13367,7 @@ GameObject:
   - component: {fileID: 880882485}
   - component: {fileID: 880882487}
   - component: {fileID: 880882486}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13415,7 +13451,7 @@ GameObject:
   - component: {fileID: 881289989}
   - component: {fileID: 881289991}
   - component: {fileID: 881289990}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13868,7 +13904,7 @@ GameObject:
   - component: {fileID: 907100403}
   - component: {fileID: 907100405}
   - component: {fileID: 907100404}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13952,7 +13988,7 @@ GameObject:
   - component: {fileID: 909090045}
   - component: {fileID: 909090047}
   - component: {fileID: 909090046}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: 'Text (TMP) '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14202,7 +14238,7 @@ GameObject:
   - component: {fileID: 923294094}
   - component: {fileID: 923294096}
   - component: {fileID: 923294095}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14276,7 +14312,7 @@ GameObject:
   m_Component:
   - component: {fileID: 941241136}
   - component: {fileID: 941241137}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14322,7 +14358,7 @@ GameObject:
   - component: {fileID: 942118087}
   - component: {fileID: 942118089}
   - component: {fileID: 942118088}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: 'Text (TMP) '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14462,7 +14498,7 @@ GameObject:
   - component: {fileID: 944400285}
   - component: {fileID: 944400284}
   - component: {fileID: 944400283}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Score Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14613,7 +14649,7 @@ GameObject:
   - component: {fileID: 951889629}
   - component: {fileID: 951889631}
   - component: {fileID: 951889630}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14687,7 +14723,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 965194267}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: End Tutorial
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14877,7 +14913,7 @@ GameObject:
   m_Component:
   - component: {fileID: 976558852}
   - component: {fileID: 976558853}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Interaction Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14963,7 +14999,7 @@ GameObject:
   - component: {fileID: 981894802}
   - component: {fileID: 981894804}
   - component: {fileID: 981894803}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15113,7 +15149,7 @@ GameObject:
   - component: {fileID: 985136676}
   - component: {fileID: 985136678}
   - component: {fileID: 985136677}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15342,7 +15378,7 @@ GameObject:
   - component: {fileID: 1011982862}
   - component: {fileID: 1011982861}
   - component: {fileID: 1011982860}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15589,7 +15625,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c6984c48aed9a154294088f4265d8478, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c6984c48aed9a154294088f4265d8478, type: 3}
       propertyPath: m_IsActive
@@ -15999,7 +16035,7 @@ GameObject:
   - component: {fileID: 1034658887}
   - component: {fileID: 1034658889}
   - component: {fileID: 1034658888}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16075,7 +16111,7 @@ GameObject:
   - component: {fileID: 1038402308}
   - component: {fileID: 1038402310}
   - component: {fileID: 1038402309}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16152,7 +16188,7 @@ GameObject:
   - component: {fileID: 1049225666}
   - component: {fileID: 1049225665}
   - component: {fileID: 1049225664}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16303,7 +16339,7 @@ GameObject:
   - component: {fileID: 1052829490}
   - component: {fileID: 1052829492}
   - component: {fileID: 1052829491}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16382,7 +16418,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1059020038}
   - component: {fileID: 1059020039}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: BlendShape Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16490,7 +16526,7 @@ GameObject:
   - component: {fileID: 1060462446}
   - component: {fileID: 1060462445}
   - component: {fileID: 1060462444}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: CoachingCardRoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16699,7 +16735,7 @@ GameObject:
   - component: {fileID: 1062066742}
   - component: {fileID: 1062066744}
   - component: {fileID: 1062066743}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16849,7 +16885,7 @@ GameObject:
   - component: {fileID: 1088476155}
   - component: {fileID: 1088476157}
   - component: {fileID: 1088476156}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16933,7 +16969,7 @@ GameObject:
   - component: {fileID: 1090938576}
   - component: {fileID: 1090938578}
   - component: {fileID: 1090938577}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17009,7 +17045,7 @@ GameObject:
   - component: {fileID: 1091077123}
   - component: {fileID: 1091077125}
   - component: {fileID: 1091077124}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17087,7 +17123,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1104213108}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Shield 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17520,7 +17556,7 @@ GameObject:
   - component: {fileID: 1131056417}
   - component: {fileID: 1131056419}
   - component: {fileID: 1131056418}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: MaskFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17670,7 +17706,7 @@ GameObject:
   - component: {fileID: 1151127141}
   - component: {fileID: 1151127143}
   - component: {fileID: 1151127142}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Audio Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17837,7 +17873,7 @@ GameObject:
   - component: {fileID: 1157547655}
   - component: {fileID: 1157547657}
   - component: {fileID: 1157547656}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17913,7 +17949,7 @@ GameObject:
   - component: {fileID: 1162497339}
   - component: {fileID: 1162497341}
   - component: {fileID: 1162497340}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17989,7 +18025,7 @@ GameObject:
   - component: {fileID: 1163501710}
   - component: {fileID: 1163501712}
   - component: {fileID: 1163501711}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18074,7 +18110,7 @@ GameObject:
   - component: {fileID: 1168716711}
   - component: {fileID: 1168716710}
   - component: {fileID: 1168716709}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18378,7 +18414,7 @@ GameObject:
   - component: {fileID: 1178204306}
   - component: {fileID: 1178204305}
   - component: {fileID: 1178204304}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18531,7 +18567,7 @@ GameObject:
   - component: {fileID: 1185483926}
   - component: {fileID: 1185483928}
   - component: {fileID: 1185483927}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18810,7 +18846,7 @@ GameObject:
   - component: {fileID: 1189882996}
   - component: {fileID: 1189882998}
   - component: {fileID: 1189882997}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18885,7 +18921,7 @@ GameObject:
   - component: {fileID: 1192231350}
   - component: {fileID: 1192231352}
   - component: {fileID: 1192231351}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19036,7 +19072,7 @@ GameObject:
   - component: {fileID: 1204851522}
   - component: {fileID: 1204851524}
   - component: {fileID: 1204851523}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19112,7 +19148,7 @@ GameObject:
   - component: {fileID: 1211267217}
   - component: {fileID: 1211267216}
   - component: {fileID: 1211267215}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19262,7 +19298,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1215120660}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19302,7 +19338,7 @@ GameObject:
   - component: {fileID: 1223860154}
   - component: {fileID: 1223860156}
   - component: {fileID: 1223860155}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19484,7 +19520,7 @@ GameObject:
   - component: {fileID: 1231041730}
   - component: {fileID: 1231041732}
   - component: {fileID: 1231041731}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19560,7 +19596,7 @@ GameObject:
   - component: {fileID: 1231824628}
   - component: {fileID: 1231824630}
   - component: {fileID: 1231824629}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19636,7 +19672,7 @@ GameObject:
   - component: {fileID: 1236224890}
   - component: {fileID: 1236224892}
   - component: {fileID: 1236224891}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: 'Text (TMP) '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19968,7 +20004,7 @@ GameObject:
   - component: {fileID: 1247283969}
   - component: {fileID: 1247283968}
   - component: {fileID: 1247283967}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20350,7 +20386,7 @@ GameObject:
   - component: {fileID: 1261404283}
   - component: {fileID: 1261404282}
   - component: {fileID: 1261404281}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20600,52 +20636,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1265061864}
   m_CullTransparentMesh: 1
---- !u!1 &1266467548
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1266467550}
-  - component: {fileID: 1266467549}
-  m_Layer: 0
-  m_Name: Menu Manager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &1266467549
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1266467548}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5e6da06795f17384b922fca33781704c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  m_StepButtonTextField: {fileID: 0}
-  m_StepList: []
---- !u!4 &1266467550
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1266467548}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1271002808
 GameObject:
   m_ObjectHideFlags: 0
@@ -20734,7 +20724,7 @@ GameObject:
   - component: {fileID: 1271258439}
   - component: {fileID: 1271258438}
   - component: {fileID: 1271258437}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20885,7 +20875,7 @@ GameObject:
   - component: {fileID: 1277833897}
   - component: {fileID: 1277833899}
   - component: {fileID: 1277833898}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20960,7 +20950,7 @@ GameObject:
   - component: {fileID: 1278676810}
   - component: {fileID: 1278676812}
   - component: {fileID: 1278676811}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Front
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21037,7 +21027,7 @@ GameObject:
   - component: {fileID: 1292543479}
   - component: {fileID: 1292543481}
   - component: {fileID: 1292543480}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21112,7 +21102,7 @@ GameObject:
   - component: {fileID: 1303732838}
   - component: {fileID: 1303732840}
   - component: {fileID: 1303732839}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Front
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21189,7 +21179,7 @@ GameObject:
   - component: {fileID: 1304690691}
   - component: {fileID: 1304690693}
   - component: {fileID: 1304690692}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21417,7 +21407,7 @@ GameObject:
   - component: {fileID: 1329897865}
   - component: {fileID: 1329897864}
   - component: {fileID: 1329897863}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21569,7 +21559,7 @@ GameObject:
   - component: {fileID: 1330315102}
   - component: {fileID: 1330315104}
   - component: {fileID: 1330315103}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21645,7 +21635,7 @@ GameObject:
   - component: {fileID: 1338565903}
   - component: {fileID: 1338565902}
   - component: {fileID: 1338565901}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21801,7 +21791,7 @@ GameObject:
   - component: {fileID: 1343451561}
   - component: {fileID: 1343451563}
   - component: {fileID: 1343451562}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21876,7 +21866,7 @@ GameObject:
   - component: {fileID: 1343484311}
   - component: {fileID: 1343484313}
   - component: {fileID: 1343484312}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21952,7 +21942,7 @@ GameObject:
   - component: {fileID: 1344713588}
   - component: {fileID: 1344713590}
   - component: {fileID: 1344713589}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22028,7 +22018,7 @@ GameObject:
   - component: {fileID: 1346238764}
   - component: {fileID: 1346238766}
   - component: {fileID: 1346238765}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22103,7 +22093,7 @@ GameObject:
   - component: {fileID: 1348989734}
   - component: {fileID: 1348989736}
   - component: {fileID: 1348989735}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22182,7 +22172,7 @@ GameObject:
   - component: {fileID: 1353856401}
   - component: {fileID: 1353856400}
   - component: {fileID: 1353856399}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Restart
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22485,7 +22475,7 @@ GameObject:
   - component: {fileID: 1359197524}
   - component: {fileID: 1359197526}
   - component: {fileID: 1359197525}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22655,7 +22645,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c6984c48aed9a154294088f4265d8478, type: 3}
       propertyPath: m_Layer
-      value: 5
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c6984c48aed9a154294088f4265d8478, type: 3}
       propertyPath: m_IsActive
@@ -23067,7 +23057,7 @@ GameObject:
   - component: {fileID: 1376513290}
   - component: {fileID: 1376513292}
   - component: {fileID: 1376513291}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: MaskFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23142,7 +23132,7 @@ GameObject:
   - component: {fileID: 1379817597}
   - component: {fileID: 1379817599}
   - component: {fileID: 1379817598}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23218,7 +23208,7 @@ GameObject:
   - component: {fileID: 1396440563}
   - component: {fileID: 1396440565}
   - component: {fileID: 1396440564}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: 'Text (TMP) '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23430,7 +23420,7 @@ GameObject:
   - component: {fileID: 1414136518}
   - component: {fileID: 1414136520}
   - component: {fileID: 1414136519}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23506,7 +23496,7 @@ GameObject:
   - component: {fileID: 1420038324}
   - component: {fileID: 1420038326}
   - component: {fileID: 1420038325}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23581,7 +23571,7 @@ GameObject:
   - component: {fileID: 1422215528}
   - component: {fileID: 1422215530}
   - component: {fileID: 1422215529}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23657,7 +23647,7 @@ GameObject:
   - component: {fileID: 1430437623}
   - component: {fileID: 1430437625}
   - component: {fileID: 1430437624}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Audio Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23823,7 +23813,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1431350082}
   - component: {fileID: 1431350083}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23870,7 +23860,7 @@ GameObject:
   - component: {fileID: 1432850490}
   - component: {fileID: 1432850492}
   - component: {fileID: 1432850491}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23946,7 +23936,7 @@ GameObject:
   - component: {fileID: 1434669042}
   - component: {fileID: 1434669044}
   - component: {fileID: 1434669043}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24022,7 +24012,7 @@ GameObject:
   - component: {fileID: 1438350821}
   - component: {fileID: 1438350823}
   - component: {fileID: 1438350822}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24143,7 +24133,7 @@ GameObject:
   - component: {fileID: 1446171311}
   - component: {fileID: 1446171313}
   - component: {fileID: 1446171312}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24217,7 +24207,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1457981922}
   - component: {fileID: 1457981923}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24492,7 +24482,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: 'Hitting an enemy will cause the shield to bounce back to you. If you miss,
-    the shield will respawn on your arm after 10 seconds. '
+    the shield will respawn in front of you after 10 seconds. '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f675742eaf9c20a4f909d78ee7a14fed, type: 2}
   m_sharedMaterial: {fileID: 4687939059374929122, guid: f675742eaf9c20a4f909d78ee7a14fed, type: 2}
@@ -24583,7 +24573,7 @@ GameObject:
   - component: {fileID: 1470547726}
   - component: {fileID: 1470547728}
   - component: {fileID: 1470547727}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24836,7 +24826,7 @@ GameObject:
   - component: {fileID: 1480615643}
   - component: {fileID: 1480615645}
   - component: {fileID: 1480615644}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24911,7 +24901,7 @@ GameObject:
   - component: {fileID: 1490402971}
   - component: {fileID: 1490402973}
   - component: {fileID: 1490402972}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24987,7 +24977,7 @@ GameObject:
   - component: {fileID: 1502715791}
   - component: {fileID: 1502715793}
   - component: {fileID: 1502715792}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25062,7 +25052,7 @@ GameObject:
   - component: {fileID: 1503027341}
   - component: {fileID: 1503027343}
   - component: {fileID: 1503027342}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25139,7 +25129,7 @@ GameObject:
   - component: {fileID: 1507922508}
   - component: {fileID: 1507922507}
   - component: {fileID: 1507922506}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25279,6 +25269,125 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1507922504}
   m_CullTransparentMesh: 0
+--- !u!1 &1511441633
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1511441638}
+  - component: {fileID: 1511441637}
+  - component: {fileID: 1511441636}
+  - component: {fileID: 1511441635}
+  - component: {fileID: 1511441634}
+  m_Layer: 8
+  m_Name: Walls
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!65 &1511441634
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511441633}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 32.35, y: 17.74, z: 1}
+  m_Center: {x: 0, y: 0, z: -14.6}
+--- !u!65 &1511441635
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511441633}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 32.35, y: 17.74, z: 1}
+  m_Center: {x: 0, y: 0, z: 14.6}
+--- !u!65 &1511441636
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511441633}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 17.74, z: 32.35}
+  m_Center: {x: -12.26, y: 0, z: 0}
+--- !u!65 &1511441637
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511441633}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 17.74, z: 32.35}
+  m_Center: {x: 12.26, y: 0, z: 0}
+--- !u!4 &1511441638
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1511441633}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1515621625
 GameObject:
   m_ObjectHideFlags: 0
@@ -25366,7 +25475,7 @@ GameObject:
   - component: {fileID: 1518097600}
   - component: {fileID: 1518097602}
   - component: {fileID: 1518097601}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25442,7 +25551,7 @@ GameObject:
   - component: {fileID: 1518318184}
   - component: {fileID: 1518318186}
   - component: {fileID: 1518318185}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25594,7 +25703,7 @@ GameObject:
   - component: {fileID: 1539496410}
   - component: {fileID: 1539496409}
   - component: {fileID: 1539496408}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25811,7 +25920,7 @@ GameObject:
   - component: {fileID: 1546120835}
   - component: {fileID: 1546120837}
   - component: {fileID: 1546120836}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25886,7 +25995,7 @@ GameObject:
   - component: {fileID: 1546384796}
   - component: {fileID: 1546384798}
   - component: {fileID: 1546384797}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25960,7 +26069,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1572129470}
   - component: {fileID: 1572129471}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Outline  Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26065,7 +26174,7 @@ GameObject:
   - component: {fileID: 1572220426}
   - component: {fileID: 1572220428}
   - component: {fileID: 1572220427}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26141,7 +26250,7 @@ GameObject:
   - component: {fileID: 1574863504}
   - component: {fileID: 1574863506}
   - component: {fileID: 1574863505}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26217,7 +26326,7 @@ GameObject:
   - component: {fileID: 1576080840}
   - component: {fileID: 1576080842}
   - component: {fileID: 1576080841}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26302,7 +26411,7 @@ GameObject:
   - component: {fileID: 1577746555}
   - component: {fileID: 1577746554}
   - component: {fileID: 1577746553}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Retry text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26452,7 +26561,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1583938776}
   - component: {fileID: 1583938777}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26499,7 +26608,7 @@ GameObject:
   - component: {fileID: 1592732297}
   - component: {fileID: 1592732299}
   - component: {fileID: 1592732298}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26605,7 +26714,7 @@ GameObject:
   - component: {fileID: 1597770222}
   - component: {fileID: 1597770224}
   - component: {fileID: 1597770223}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26682,7 +26791,7 @@ GameObject:
   - component: {fileID: 1601897137}
   - component: {fileID: 1601897136}
   - component: {fileID: 1601897135}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26833,7 +26942,7 @@ GameObject:
   - component: {fileID: 1606322765}
   - component: {fileID: 1606322767}
   - component: {fileID: 1606322766}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27137,7 +27246,7 @@ GameObject:
   - component: {fileID: 1619060093}
   - component: {fileID: 1619060095}
   - component: {fileID: 1619060094}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27212,7 +27321,7 @@ GameObject:
   - component: {fileID: 1621457776}
   - component: {fileID: 1621457778}
   - component: {fileID: 1621457777}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27363,7 +27472,7 @@ GameObject:
   - component: {fileID: 1623056214}
   - component: {fileID: 1623056216}
   - component: {fileID: 1623056215}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27514,7 +27623,7 @@ GameObject:
   - component: {fileID: 1633929299}
   - component: {fileID: 1633929301}
   - component: {fileID: 1633929300}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27589,7 +27698,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1634066173}
   - component: {fileID: 1634066174}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: BlendShape Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27919,7 +28028,7 @@ GameObject:
   - component: {fileID: 1642358441}
   - component: {fileID: 1642358443}
   - component: {fileID: 1642358442}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27997,7 +28106,7 @@ GameObject:
   - component: {fileID: 1643015754}
   - component: {fileID: 1643015753}
   - component: {fileID: 1643015752}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28106,7 +28215,7 @@ GameObject:
   - component: {fileID: 1643176368}
   - component: {fileID: 1643176370}
   - component: {fileID: 1643176369}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28184,7 +28293,7 @@ GameObject:
   - component: {fileID: 1656889660}
   - component: {fileID: 1656889659}
   - component: {fileID: 1656889658}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28293,7 +28402,7 @@ GameObject:
   - component: {fileID: 1658987872}
   - component: {fileID: 1658987874}
   - component: {fileID: 1658987873}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28368,7 +28477,7 @@ GameObject:
   - component: {fileID: 1669038852}
   - component: {fileID: 1669038854}
   - component: {fileID: 1669038853}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28444,7 +28553,7 @@ GameObject:
   - component: {fileID: 1669543058}
   - component: {fileID: 1669543060}
   - component: {fileID: 1669543059}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28520,7 +28629,7 @@ GameObject:
   - component: {fileID: 1672340618}
   - component: {fileID: 1672340620}
   - component: {fileID: 1672340619}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28595,7 +28704,7 @@ GameObject:
   - component: {fileID: 1673605348}
   - component: {fileID: 1673605350}
   - component: {fileID: 1673605349}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Button Front
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28673,7 +28782,7 @@ GameObject:
   - component: {fileID: 1683873393}
   - component: {fileID: 1683873392}
   - component: {fileID: 1683873391}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28902,7 +29011,7 @@ GameObject:
   - component: {fileID: 1707203131}
   - component: {fileID: 1707203133}
   - component: {fileID: 1707203132}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Card
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28977,7 +29086,7 @@ GameObject:
   - component: {fileID: 1709345545}
   - component: {fileID: 1709345547}
   - component: {fileID: 1709345546}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29052,7 +29161,7 @@ GameObject:
   - component: {fileID: 1721807634}
   - component: {fileID: 1721807636}
   - component: {fileID: 1721807635}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29128,7 +29237,7 @@ GameObject:
   - component: {fileID: 1730568663}
   - component: {fileID: 1730568665}
   - component: {fileID: 1730568664}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29204,7 +29313,7 @@ GameObject:
   - component: {fileID: 1753844352}
   - component: {fileID: 1753844354}
   - component: {fileID: 1753844353}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29356,7 +29465,7 @@ GameObject:
   - component: {fileID: 1758958931}
   - component: {fileID: 1758958933}
   - component: {fileID: 1758958932}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29507,7 +29616,7 @@ GameObject:
   - component: {fileID: 1765637155}
   - component: {fileID: 1765637157}
   - component: {fileID: 1765637156}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29732,7 +29841,7 @@ GameObject:
   - component: {fileID: 1767580108}
   - component: {fileID: 1767580110}
   - component: {fileID: 1767580109}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29884,7 +29993,7 @@ GameObject:
   - component: {fileID: 1776718767}
   - component: {fileID: 1776718769}
   - component: {fileID: 1776718768}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29966,7 +30075,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1781119951}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Shield
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30006,7 +30115,7 @@ GameObject:
   - component: {fileID: 1782308004}
   - component: {fileID: 1782308006}
   - component: {fileID: 1782308005}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30082,7 +30191,7 @@ GameObject:
   - component: {fileID: 1790475272}
   - component: {fileID: 1790475274}
   - component: {fileID: 1790475273}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30345,7 +30454,7 @@ GameObject:
   - component: {fileID: 1809158420}
   - component: {fileID: 1809158422}
   - component: {fileID: 1809158421}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30495,7 +30604,7 @@ GameObject:
   - component: {fileID: 1813675107}
   - component: {fileID: 1813675109}
   - component: {fileID: 1813675108}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30571,7 +30680,7 @@ GameObject:
   - component: {fileID: 1817524724}
   - component: {fileID: 1817524723}
   - component: {fileID: 1817524722}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30798,7 +30907,7 @@ GameObject:
   - component: {fileID: 1826682242}
   - component: {fileID: 1826682244}
   - component: {fileID: 1826682243}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31063,7 +31172,7 @@ GameObject:
   - component: {fileID: 1850744161}
   - component: {fileID: 1850744163}
   - component: {fileID: 1850744162}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31139,7 +31248,7 @@ GameObject:
   - component: {fileID: 1866059208}
   - component: {fileID: 1866059210}
   - component: {fileID: 1866059209}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31212,7 +31321,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1876035599}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Shield Spawn Point
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31320,7 +31429,7 @@ GameObject:
   - component: {fileID: 1877872867}
   - component: {fileID: 1877872869}
   - component: {fileID: 1877872868}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31397,7 +31506,7 @@ GameObject:
   - component: {fileID: 1882897619}
   - component: {fileID: 1882897618}
   - component: {fileID: 1882897617}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31492,7 +31601,7 @@ GameObject:
   - component: {fileID: 1895106944}
   - component: {fileID: 1895106946}
   - component: {fileID: 1895106945}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31569,7 +31678,7 @@ GameObject:
   - component: {fileID: 1896048281}
   - component: {fileID: 1896048280}
   - component: {fileID: 1896048279}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31665,7 +31774,7 @@ GameObject:
   - component: {fileID: 1896088014}
   - component: {fileID: 1896088013}
   - component: {fileID: 1896088012}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31966,7 +32075,7 @@ GameObject:
   - component: {fileID: 1899013891}
   - component: {fileID: 1899013893}
   - component: {fileID: 1899013892}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32042,7 +32151,7 @@ GameObject:
   - component: {fileID: 1899209282}
   - component: {fileID: 1899209284}
   - component: {fileID: 1899209283}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Card
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32117,7 +32226,7 @@ GameObject:
   - component: {fileID: 1905644891}
   - component: {fileID: 1905644893}
   - component: {fileID: 1905644892}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32345,7 +32454,7 @@ GameObject:
   - component: {fileID: 1916011411}
   - component: {fileID: 1916011413}
   - component: {fileID: 1916011412}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32493,7 +32602,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1922690419}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Shield 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32533,7 +32642,7 @@ GameObject:
   - component: {fileID: 1930022354}
   - component: {fileID: 1930022356}
   - component: {fileID: 1930022355}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32683,7 +32792,7 @@ GameObject:
   - component: {fileID: 1936501196}
   - component: {fileID: 1936501198}
   - component: {fileID: 1936501197}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32759,7 +32868,7 @@ GameObject:
   - component: {fileID: 1936515641}
   - component: {fileID: 1936515643}
   - component: {fileID: 1936515642}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32912,7 +33021,7 @@ GameObject:
   - component: {fileID: 1943403229}
   - component: {fileID: 1943403228}
   - component: {fileID: 1943403227}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33126,7 +33235,7 @@ GameObject:
   - component: {fileID: 1958613942}
   - component: {fileID: 1958613944}
   - component: {fileID: 1958613943}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33244,7 +33353,7 @@ GameObject:
   - component: {fileID: 1959565758}
   - component: {fileID: 1959565760}
   - component: {fileID: 1959565759}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Step Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33480,7 +33589,7 @@ GameObject:
   - component: {fileID: 1981214096}
   - component: {fileID: 1981214098}
   - component: {fileID: 1981214097}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: 'Text (TMP) '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33626,7 +33735,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1988760834}
   - component: {fileID: 1988760835}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Bounds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33674,7 +33783,7 @@ GameObject:
   - component: {fileID: 1989212020}
   - component: {fileID: 1989212019}
   - component: {fileID: 1989212018}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33921,7 +34030,7 @@ GameObject:
   - component: {fileID: 2010228124}
   - component: {fileID: 2010228126}
   - component: {fileID: 2010228125}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34118,7 +34227,7 @@ GameObject:
   - component: {fileID: 2019216742}
   - component: {fileID: 2019216744}
   - component: {fileID: 2019216743}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34193,7 +34302,7 @@ GameObject:
   - component: {fileID: 2021472557}
   - component: {fileID: 2021472559}
   - component: {fileID: 2021472558}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Image Card
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34551,7 +34660,7 @@ GameObject:
   - component: {fileID: 2050544713}
   - component: {fileID: 2050544712}
   - component: {fileID: 2050544711}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34908,7 +35017,7 @@ GameObject:
   - component: {fileID: 2063620606}
   - component: {fileID: 2063620605}
   - component: {fileID: 2063620604}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: CoachingCardRoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35503,7 +35612,7 @@ GameObject:
   - component: {fileID: 2085817136}
   - component: {fileID: 2085817138}
   - component: {fileID: 2085817137}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35578,7 +35687,7 @@ GameObject:
   - component: {fileID: 2088496735}
   - component: {fileID: 2088496737}
   - component: {fileID: 2088496736}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Highlighted Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35818,7 +35927,7 @@ GameObject:
   - component: {fileID: 2092877280}
   - component: {fileID: 2092877282}
   - component: {fileID: 2092877281}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35979,7 +36088,7 @@ GameObject:
   - component: {fileID: 2096721865}
   - component: {fileID: 2096721864}
   - component: {fileID: 2096721863}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Modal Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36130,7 +36239,7 @@ GameObject:
   - component: {fileID: 2114414273}
   - component: {fileID: 2114414275}
   - component: {fileID: 2114414274}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36281,7 +36390,7 @@ GameObject:
   - component: {fileID: 2130879995}
   - component: {fileID: 2130879997}
   - component: {fileID: 2130879996}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36357,7 +36466,7 @@ GameObject:
   - component: {fileID: 2135058567}
   - component: {fileID: 2135058569}
   - component: {fileID: 2135058568}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Dot (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36435,7 +36544,7 @@ GameObject:
   - component: {fileID: 2139370316}
   - component: {fileID: 2139370315}
   - component: {fileID: 2139370314}
-  m_Layer: 5
+  m_Layer: 8
   m_Name: Mask Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36623,4 +36732,4 @@ SceneRoots:
   - {fileID: 165107362}
   - {fileID: 1107251100}
   - {fileID: 1223948804}
-  - {fileID: 1266467550}
+  - {fileID: 1511441638}

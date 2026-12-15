@@ -182,6 +182,8 @@ namespace UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets
 
             var combinedPosition = Vector3.Lerp(m_RightMovementPose.position, m_LeftMovementPose.position, leftHandBlend);
             var combinedRotation = Quaternion.Slerp(m_RightMovementPose.rotation, m_LeftMovementPose.rotation, leftHandBlend);
+
+            combinedPosition = new Vector3(Mathf.Clamp(combinedPosition.x, -16f, 16f), combinedPosition.y, Mathf.Clamp(combinedPosition.z, -16f, 16f));
             m_CombinedTransform.SetPositionAndRotation(combinedPosition, combinedRotation);
 
             return base.ComputeDesiredMove(input);

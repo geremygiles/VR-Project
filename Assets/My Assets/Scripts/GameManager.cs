@@ -10,6 +10,10 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject resultsMenu;
     [SerializeField] private TextMeshProUGUI scoreText;
 
+    private bool canPause = false;
+
+    public bool CanPause {  get { return canPause; } }
+
     private PauseManager pauseManager;
 
     private void Start()
@@ -28,6 +32,11 @@ public class GameManager : MonoBehaviour
         CheckLose();
     }
 
+    public void EnablePause()
+    {
+        canPause = true;
+    }
+
     private void CheckLose()
     {
         if (playerHealth <= 0)
@@ -35,6 +44,7 @@ public class GameManager : MonoBehaviour
             pauseManager.TogglePause(false);
             resultsMenu.SetActive(true);
             scoreText.text = "Final Score: " + score;
+            canPause = false;
         }
     }
 }

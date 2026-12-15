@@ -54,11 +54,21 @@ public class Enemy : MonoBehaviour
 
         yield return new WaitForSeconds(2f);
 
-        gameManager.DecrementHealth();
+        if (Vector3.Distance(transform.position, target.position) < 2f)
+        {
+            gameManager.DecrementHealth();
 
-        FindAnyObjectByType<EnemySpawner>().enemyDie?.Invoke();
+            FindAnyObjectByType<EnemySpawner>().enemyDie?.Invoke();
 
-        Destroy(gameObject);
+            Destroy(gameObject);
+        }
+
+        else
+        {
+            moveSpeed = 1;
+            animator.SetTrigger("Run");
+        }
+            
     }
 
     private void OnCollisionEnter(Collision collision)
@@ -71,6 +81,7 @@ public class Enemy : MonoBehaviour
 
     private void Die()
     {
+        StopAllCoroutines();
         gameManager.IncrementScore();
         alive = false;
         animator.SetTrigger("Die");

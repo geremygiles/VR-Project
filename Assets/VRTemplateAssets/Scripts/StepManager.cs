@@ -26,12 +26,26 @@ namespace Unity.VRTemplate
         [SerializeField]
         List<Step> m_StepList = new List<Step>();
 
+        private PauseManager pauseManager;
+
+        private void Start()
+        {
+            pauseManager = FindAnyObjectByType<PauseManager>();
+        }
+
         int m_CurrentStepIndex = 0;
 
         public void Next()
         {
             m_StepList[m_CurrentStepIndex].stepObject.SetActive(false);
-            m_CurrentStepIndex = (m_CurrentStepIndex + 1) % m_StepList.Count;
+            m_CurrentStepIndex = m_CurrentStepIndex + 1;
+            if (m_CurrentStepIndex >= m_StepList.Count)
+            {
+                pauseManager.TogglePause(true);
+                Destroy(gameObject.transform.parent.gameObject);
+                return;
+            }
+
             m_StepList[m_CurrentStepIndex].stepObject.SetActive(true);
             m_StepButtonTextField.text = m_StepList[m_CurrentStepIndex].buttonText;
         }

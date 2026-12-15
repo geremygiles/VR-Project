@@ -39,7 +39,26 @@ public class Enemy : MonoBehaviour
             transform.position = new Vector3(transform.position.x, 0, transform.position.z);
         }
 
-        animator.speed = pauseManager.IsPaused ? 1 : 0;
+        if (Vector3.Distance(transform.position, target.position) < 1f)
+        {
+            StartCoroutine(DamagePlayer());
+        }
+
+        animator.SetFloat("moveSpeed", pauseManager.IsPaused ? 0 : moveSpeed * 0.25f); 
+    }
+
+    private IEnumerator DamagePlayer()
+    {
+        animator.SetTrigger("Attack");
+        moveSpeed = 0;
+
+        yield return new WaitForSeconds(3f);
+
+        gameManager.DecrementHealth();
+
+        FindAnyObjectByType<EnemySpawner>().enemyDie?.Invoke();
+
+        Destroy(gameObject);
     }
 
     private void OnCollisionEnter(Collision collision)
@@ -47,15 +66,6 @@ public class Enemy : MonoBehaviour
         if ((collision.gameObject.CompareTag("Shield") || collision.gameObject.CompareTag("Hammer")) && !pauseManager.IsPaused)
         {
             if (collision.rigidbody.linearVelocity.magnitude > 2f) Die();
-        }
-
-        if (collider.gameObject.CompareTag("Player"))
-        {
-            gameManager.DecrementHealth();
-
-            FindAnyObjectByType<EnemySpawner>().enemyDie?.Invoke();
-
-            Destroy(gameObject);
         }
     }
 

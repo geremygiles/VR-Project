@@ -8,6 +8,9 @@ public class PauseManager : MonoBehaviour
 
     [SerializeField] private InputActionProperty pauseButton;
 
+    [SerializeField] private GameObject leftPokeInteractor;
+    [SerializeField] private GameObject rightPokeInteractor;
+
     public bool IsPaused
     {
         get { return isPaused; }
@@ -30,6 +33,9 @@ public class PauseManager : MonoBehaviour
         // Show/hide pause menu
 
         pauseMenu.SetActive(isPaused && showPauseMenu);
+
+        leftPokeInteractor.SetActive(isPaused);
+        rightPokeInteractor.SetActive(isPaused);
     }
 
     public void Restart()

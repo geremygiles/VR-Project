@@ -17,6 +17,8 @@ public class EnemySpawner : MonoBehaviour
 
     float ticker = 0;
 
+    private PauseManager pauseManager;
+
     public UnityEvent enemyDie;
 
     private void OnEnable()
@@ -27,11 +29,13 @@ public class EnemySpawner : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        pauseManager = FindAnyObjectByType<PauseManager>();
     }
 
     private void FixedUpdate()
     {
+        if (pauseManager.IsPaused) return;
+
         ticker += Time.deltaTime;
 
         if (ticker >= spawnWait)
@@ -50,7 +54,7 @@ public class EnemySpawner : MonoBehaviour
     {
         Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)];
 
-        Enemy enemy = Instantiate(enemyPrefab, spawnPoint).GetComponent<Enemy>();
+        Enemy enemy = Instantiate(enemyPrefab, spawnPoint.transform.position, Quaternion.identity).GetComponent<Enemy>();
 
         enemy.target = player.transform;
 

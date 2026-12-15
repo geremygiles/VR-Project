@@ -6,7 +6,7 @@ public class PauseManager : MonoBehaviour
 {
     private bool isPaused = true;
 
-    [SerializeField] private InputActionProperty[] pauseButtons;
+    [SerializeField] private InputActionProperty pauseButton;
 
     public bool IsPaused
     {
@@ -16,23 +16,20 @@ public class PauseManager : MonoBehaviour
     private void Update()
     {
         // Read pause
-        foreach (var button in pauseButtons)
+        if (pauseButton.action.WasPressedThisFrame())
         {
-            if (button.action.WasPressedThisFrame())
-            {
-                TogglePause();
-            }
+            TogglePause(true);
         }
     }
 
     [SerializeField] private GameObject pauseMenu;
 
-    public void TogglePause()
+    public void TogglePause(bool showPauseMenu)
     {
         isPaused = !isPaused;
         // Show/hide pause menu
 
-        pauseMenu.SetActive(isPaused);
+        pauseMenu.SetActive(isPaused && showPauseMenu);
     }
 
     public void Restart()

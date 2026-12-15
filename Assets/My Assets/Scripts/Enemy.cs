@@ -6,6 +6,8 @@ public class Enemy : MonoBehaviour
 
     [SerializeField] Animator animator;
 
+    private PauseManager pauseManager;
+    private GameManager gameManager;
     CapsuleCollider collider;
 
     bool alive = true;
@@ -19,6 +21,8 @@ public class Enemy : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        pauseManager = FindAnyObjectByType<PauseManager>();
+        gameManager = FindAnyObjectByType<GameManager>();
         collider = GetComponent<CapsuleCollider>();
 
         animator.SetFloat("moveSpeed", moveSpeed * 0.25f);
@@ -27,25 +31,37 @@ public class Enemy : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (alive)
+        if (alive && !pauseManager.IsPaused)
         {
             transform.LookAt(target.position);
             transform.rotation =  Quaternion.Euler(0, transform.rotation.eulerAngles.y, 0);
             transform.position = Vector3.MoveTowards(transform.position, target.position, Time.deltaTime * moveSpeed);
             transform.position = new Vector3(transform.position.x, 0, transform.position.z);
         }
+
+        animator.speed = pauseManager.IsPaused ? 1 : 0;
     }
 
     private void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.CompareTag("Shield") || collision.gameObject.CompareTag("Hammer"))
+        if ((collision.gameObject.CompareTag("Shield") || collision.gameObject.CompareTag("Hammer")) && !pauseManager.IsPaused)
         {
             if (collision.rigidbody.linearVelocity.magnitude > 2f) Die();
+        }
+
+        if (collider.gameObject.CompareTag("Player"))
+        {
+            gameManager.DecrementHealth();
+
+            FindAnyObjectByType<EnemySpawner>().enemyDie?.Invoke();
+
+            Destroy(gameObject);
         }
     }
 
     private void Die()
     {
+        gameManager.IncrementScore();
         alive = false;
         animator.SetTrigger("Die");
         collider.enabled = false;
